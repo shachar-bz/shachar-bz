@@ -6,7 +6,7 @@ I enjoy building AI applications that bring models, data, and software together.
 
 ## Experience
 
-### Software Developer | ZebeAI
+### AI Engineer & Technology Advisor | ZebeAI
 
 [ZebeAI](https://zebeai.info/en) is a research project by The Open University of Israel that monitors AI-generated and AI-manipulated content in Israeli election campaigns.
 
